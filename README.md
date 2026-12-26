@@ -38,27 +38,10 @@
 
 ## 使い方（Claude Code）
 
-1. Claude Code で、次の2つを実行して入れます。
+1. スキルを入れます。入れ方は、このページの「Releases」にある最新版の説明に書いてあります。
+2. 読みにくい文章を渡して「セリフで」と頼みます。
 
-   ```
-   /plugin marketplace add toru-taaaaan/serifu-skill
-   /plugin install serifu@serifu-skill
-   ```
-
-   プラグインを使わずに入れたいときは、ターミナルで次の2行でも入ります（`~/.claude/skills/serifu/` に置かれます）。
-
-   ```
-   git clone https://github.com/toru-taaaaan/serifu-skill.git
-   mkdir -p ~/.claude/skills && cp -R serifu-skill/skills/serifu ~/.claude/skills/
-   ```
-
-2. Claude Code で、読みにくい文章やURLを渡して「セリフで」と頼みます。
-
-   ```
-   この文章をセリフで（ここに文章やURLを貼る）
-   ```
-
-使うたびに、何をどんな会話にしたかの短い記録がたまります（プラグインならプラグイン用のデータフォルダ、直接入れた場合はスキルの `references/past-runs/`）。次に使うときはその記録を読むので、使うほどあなた好みのテンポに近づきます。
+使うたびに、何をどんな会話にしたかの短い記録がたまります。次に使うときはその記録を読むので、使うほどあなた好みのテンポに近づきます。
 
 ## スキルを入れずに試す（ChatGPT・Claude など）
 
@@ -94,9 +77,9 @@
 
 ## 作った人
 
-丹治 統（[@torutanji](https://x.com/torutanji)）。非エンジニアです。紹介記事はnoteに書いています：[面倒な文章を10倍ラクに読む方法。AIに先輩と後輩の会話にさせるだけ](https://note.com/tourutanji/n/n859d5e3a45c9)
+丹治 統（Xは @torutanji）。非エンジニアです。noteに紹介記事「面倒な文章を10倍ラクに読む方法。AIに先輩と後輩の会話にさせるだけ」を書いています。
 
-返事を日本語の声で読み上げるプラグイン「[yomiage](https://github.com/toru-taaaaan/yomiage)」も公開しています。セリフにした文章を、耳で聞けます。
+返事を日本語の声で読み上げるプラグイン「yomiage」も公開しています。セリフにした文章を、耳で聞けます。
 
 ## ライセンス
 
