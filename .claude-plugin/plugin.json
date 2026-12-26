@@ -1,7 +1,7 @@
 {
   "name": "serifu",
   "displayName": "serifu（セリフ）",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turns long, dense Japanese text into a lively two-person manga-style dialogue full of everyday analogies. 長くて難しい文章を、例え話たっぷりの2人の掛け合いに変える。",
   "author": {
     "name": "Toru Tanji",
